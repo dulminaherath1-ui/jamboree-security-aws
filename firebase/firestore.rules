@@ -1,0 +1,10 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Foundation only: no application authorization is implemented yet.
+    // Even signed-in synthetic accounts cannot read operational data.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "jamboree-security-local",
+  "private": true,
+  "engines": { "node": ">=24.12.0 <25" },
+  "scripts": {
+    "dev": "npm --prefix apps/web run dev -- --host 127.0.0.1",
+    "emulators": "node scripts/emulators.mjs start",
+    "seed": "node scripts/seed.mjs",
+    "test": "npm --prefix apps/web run test:unit",
+    "test:emulators": "node scripts/emulators.mjs test",
+    "test:browser": "npm --prefix apps/web run test:browser",
+    "lint": "npm --prefix apps/web run lint",
+    "build": "npm --prefix apps/web run build"
+  }
+}
